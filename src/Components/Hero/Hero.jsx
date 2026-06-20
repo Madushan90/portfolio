@@ -15,7 +15,7 @@ const Hero = () => {
                       <AnchorLink href='#contact'><p className='inline-block text-white bg-gradient-to-r from-orange-500 to-yellow-600 rounded-3xl px-4 py-2.5 text-center border-2 border-amber-500 transform hover:scale-105 hover:shadow-2xl transition-all duration-200' href='#'>Contact Me</p></AnchorLink>
                   </div>
                   <div>
-                      <a className='inline-block text-amber-300 border-2 border-double border-amber-500 rounded-3xl px-4 py-2.5 text-center transform bg-transparent transition-all duration-200 hover:scale-105 hover:shadow-2xl' href='#'>Download CV</a>
+                      <a className='inline-block text-amber-300 border-2 border-double border-amber-500 rounded-3xl px-4 py-2.5 text-center transform bg-transparent transition-all duration-200 hover:scale-105 hover:shadow-2xl' href='https://drive.google.com/file/d/1BRfXkIRdD5PlVMbBEav5-u7fERWQG3NZ/view?usp=sharing'>Download CV</a>
                   </div>
                 </div>
             </div>
